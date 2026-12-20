@@ -16,7 +16,7 @@
    ```bash
    git clone https://github.com/<ваш-логін>/hillel-devops-practice.git
    cd hillel-devops-practice
-   git remote add upstream https://github.com/nitrotol/hillel-devops-practice.git
+   git remote add upstream https://github.com/i-tymchenko/hillel-devops-practice.git
    ```
 
 ## Як робити кожне ДЗ
