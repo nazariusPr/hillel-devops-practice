@@ -23,7 +23,11 @@
 
 ## Відомі пастки
 
-<!-- заповнюється по ходу курсу -->
+- systemd: після правки юніта — sudo systemctl daemon-reload.
+- shop-status: працює від shop, пише лише в /srv/shop/www
+(ProtectSystem=strict + ReadWritePaths); логи — journalctl -u shop-status.
+- Джерело правди юніта — lessons/04-linux-systemd/ у репозиторії;
+у /etc/systemd/system лише копія.
 
 ## Git
 
