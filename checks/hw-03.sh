@@ -55,8 +55,8 @@ check E "у ~/.ssh/authorized_keys є ваш ключ ed25519" "додайте �
 check E "був вхід по SSH за ключем" "зайдіть з ноутбука: ssh ubuntu@<адреса VM>; журнал читається, якщо ви в групі adm" \
   'journalctl -q --no-pager -u ssh.service 2>/dev/null | grep -q "Accepted publickey" ||
    journalctl -q --no-pager --since -30d 2>/dev/null | grep -q "Accepted publickey"'
-check E "репозиторій склоновано у VM, upstream налаштовано" "git remote add upstream https://github.com/nitrotol/hillel-devops-practice.git" \
-  'git remote get-url upstream | grep -q "nitrotol/hillel-devops-practice"'
+check E "репозиторій склоновано у VM, upstream налаштовано" "git remote add upstream https://github.com/i-tymchenko/hillel-devops-practice.git" \
+  'git remote get-url upstream | grep -qE "(i-tymchenko|nitrotol)/hillel-devops-practice"'
 check E "архітектура у docs/vm.md збігається з VM ($ARCH)" "впишіть у docs/vm.md вивід uname -m з VM" \
   "grep -qw '$ARCH' docs/vm.md"
 
