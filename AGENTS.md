@@ -23,9 +23,31 @@
 
 ## Відомі пастки
 
+- systemd: після правки юніта — sudo systemctl daemon-reload.
+- shop-status: працює від shop, пише лише в /srv/shop/www
+(ProtectSystem=strict + ReadWritePaths); логи — journalctl -u shop-status.
+- Джерело правди юніта — lessons/04-linux-systemd/ у репозиторії;
+у /etc/systemd/system лише копія.
 - Мережа: діагностика знизу вгору — ip neigh → ip route get
-  → ss -tulpn / nc -zv → dig / curl -v → tcpdump -n.
+→ ss -tulpn / nc -zv → dig / curl -v → tcpdump -n.
 - connection refused → дивитись сервер (процес не слухає порт);
-  connection timeout → дивитись мережу (маршрут, фаєрвол).
+connection timeout → дивитись мережу (маршрут, фаєрвол).
 - Вивід curl -v і traceroute перед вставкою в промпт
-  знеособлювати: без токенів, cookie і внутрішніх адрес.
+знеособлювати: без токенів, cookie і внутрішніх адрес.
+
+## Git
+
+- Робоча гілка ДЗ — `hw-NN`, створена від тегу `lessons/NN-start`; у `main` напряму не комічу.
+- Зміни надсилаю через Pull Request зі свого форку до оригінального репозиторію.
+- `origin` — мій форк для push, `upstream` — оригінальний репозиторій для отримання оновлень.
+- Перед комітом перевіряю зміни через `git status` та `git diff`.
+- Повідомлення коміту має бути коротким (до 72 символів) і в наказовому способі.
+- Не використовую `git push --force` та не додаю секрети до репозиторію.
+- Контекст: `docs/process-review.md` — розбір процесу команди, з якого я виходжу.
+
+## Середовище
+
+- Linux-ДЗ виконуються у VM devops (Ubuntu Server 26.04 LTS),
+гіпервізор: Multipass 1.17 на Ubuntu 24.04.4 LTS, архітектура x86_64.
+- Команди пропонуй для цієї VM, а не для мого ноутбука.
+- Перевірка ДЗ: make check усередині VM.
