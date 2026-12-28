@@ -28,6 +28,12 @@
 (ProtectSystem=strict + ReadWritePaths); логи — journalctl -u shop-status.
 - Джерело правди юніта — lessons/04-linux-systemd/ у репозиторії;
 у /etc/systemd/system лише копія.
+- Мережа: діагностика знизу вгору — ip neigh → ip route get
+→ ss -tulpn / nc -zv → dig / curl -v → tcpdump -n.
+- connection refused → дивитись сервер (процес не слухає порт);
+connection timeout → дивитись мережу (маршрут, фаєрвол).
+- Вивід curl -v і traceroute перед вставкою в промпт
+знеособлювати: без токенів, cookie і внутрішніх адрес.
 
 ## Git
 
