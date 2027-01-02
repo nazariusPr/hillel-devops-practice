@@ -9,3 +9,4 @@
 | `04-linux-systemd/` | 4 | скрипт і шаблон юніта `shop-status`, конфіг `nginx`, сторінка `shop`, шаблон `docs/runbook.md` |
 | `05-networks-1/` | 5 | шаблон `docs/hw-05.md` для ДЗ 5 (шлях пакета, `tcpdump`, `ip neigh`, `nc`) |
 | `06-networks-2/` | 6 | шаблон `docs/hw-06.md` для ДЗ 6 (підмережі, VLSM, NAT, IPv6) |
+=======
